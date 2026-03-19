@@ -33,6 +33,7 @@ Run triage daily or weekly:
 
 If a report may expose a vulnerability, avoid posting exploit details publicly.
 Use `security` label and move discussion to private channel if needed.
+Private channel for sensitive/security reports: https://support.rosea.io/
 
 ## Stale policy
 

@@ -6,6 +6,7 @@ Public bug reports and feature requests for **Advanced Cookie Manager** (Moodle 
 
 - Promo page: https://rosea.io/advancedcookiemanager/
 - Documentation (EN): https://rosea.io/advancedcookiemanager/documentation/index-en.html
+- Support / private bug reporting: https://support.rosea.io/
 
 ## How to Report Issues
 
@@ -31,4 +32,5 @@ For bug reports, include:
 
 This repository is a public issue tracker only.
 
-For private implementation, configuration, or SLA support, use the contact options from the product page.
+For private implementation, configuration, SLA support, or private bug reporting, use:
+https://support.rosea.io/

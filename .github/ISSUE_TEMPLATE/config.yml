@@ -6,3 +6,6 @@ contact_links:
   - name: Promo / Product page
     url: https://rosea.io/advancedcookiemanager/
     about: Product overview and licensing details.
+  - name: Private security/support reporting
+    url: https://support.rosea.io/
+    about: Report sensitive issues privately or request implementation support.
