@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://rosea.io/advancedcookiemanager/documentation/index-en.html
+    about: Check setup, configuration and troubleshooting docs.
+  - name: Promo / Product page
+    url: https://rosea.io/advancedcookiemanager/
+    about: Product overview and licensing details.

@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a reproducible problem in Advanced Cookie Manager
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: input
+    id: moodle_version
+    attributes:
+      label: Moodle version
+      placeholder: "e.g. 5.1.1"
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Plugin version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: theme
+    attributes:
+      label: Theme
+      placeholder: "e.g. Boost / Alpha / custom"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / stack trace
+      description: Paste Moodle/PHP/browser console errors.
+      render: shell
+    validations:
+      required: true
